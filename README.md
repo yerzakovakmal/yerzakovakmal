@@ -2,9 +2,9 @@
 
 🔗 **Live site:** [yerzakovakmal.lovable.app](https://yerzakovakmal.lovable.app/)
 
-A personal portfolio site built to showcase my path toward Data Engineering and MLOps — my background, skills, projects, and an AI assistant visitors can ask questions to. Built for recruiters and interviewers to get a fast, honest picture of where I am and what I've built.
+A personal portfolio site showcasing my background, skills, and projects across software engineering, data, and systems — plus an AI assistant visitors can ask questions to. Built for recruiters and interviewers to get a fast, honest picture of where I am and what I've built.
 
-![Portfolio preview](https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/d31eb05f-d3d4-4d95-951b-ffa222feea86/id-preview-f1bd6710--3821cd9e-43ae-49b2-a244-1360b9eb356a.lovable.app-1783421616940.png)
+![Portfolio preview](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fyerzakovakmal.lovable.app%2F?w=1200)
 
 ## About
 
