@@ -2,9 +2,7 @@
 
 🔗 **Live site:** [yerzakovakmal.lovable.app](https://yerzakovakmal.lovable.app/)
 
-A personal portfolio site showcasing my background, skills, and projects across software engineering, data, and systems — plus an AI assistant visitors can ask questions to. Built for recruiters and interviewers to get a fast, honest picture of where I am and what I've built.
-
-![Portfolio preview](https://s.wordpress.com/mshots/v1/https%3A%2F%2Fyerzakovakmal.lovable.app%2F?w=1200)
+A personal portfolio site showcasing my background, skills, and projects across software engineering, data, and systems, plus an AI assistant visitors can ask questions to.
 
 ## About
 
@@ -41,11 +39,11 @@ I'm a second-year Computer Science student at INHA University in Tashkent (IUT),
 
 A living, five-phase MLOps learning plan — not a finished checklist:
 
-1. ✅ **Foundations** — Python, SQL, data structures, statistics
-2. 🔄 **Data Engineering Core** — pipelines, orchestration (Airflow), transformation (dbt), databases
-3. 🔄 **DevOps Core** — Docker/Kubernetes, CI/CD, cloud platforms *(current focus)*
-4. ⏳ **ML Engineering** — model deployment, monitoring, MLOps tooling
-5. ⏳ **Production MLOps** — full pipeline ownership, scaling, systems integration
+1. **Foundations** — Python, SQL, data structures, statistics
+2. **Data Engineering Core** — pipelines, orchestration (Airflow), transformation (dbt), databases
+3. **DevOps Core** — Docker/Kubernetes, CI/CD, cloud platforms *(current focus)*
+4. **ML Engineering** — model deployment, monitoring, MLOps tooling
+5. **Production MLOps** — full pipeline ownership, scaling, systems integration
 
 ## Running Locally
 
@@ -58,8 +56,8 @@ npm run dev
 
 ## Contact
 
-- 📧 [yerzakovakmal@gmail.com](mailto:yerzakovakmal@gmail.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/yerzakovakmal)
-- 🐙 [GitHub](https://github.com/yerzakovakmal)
+- [yerzakovakmal@gmail.com](mailto:yerzakovakmal@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/yerzakovakmal)
+- [GitHub](https://github.com/yerzakovakmal)
 
 Open to data analyst internship and data engineering opportunities.
