@@ -3,7 +3,7 @@
 Second-year Computer Science student at **INHA University in Tashkent (IUT)**, working toward **data engineering and MLOps**.
 Right now I'm focused on networking and DevOps: computer networks, Linux administration, CI/CD and infrastructure as code.
 
-🔗 **Portfolio:** [yerzakovakmal.lovable.app](https://yerzakovakmal.lovable.app/), with projects, a roadmap and an AI assistant you can ask about me.
+🔗 **Portfolio:** [yerzakovakmal.github.io](https://yerzakovakmal.github.io), with projects, a roadmap and an AI assistant you can ask about me.
 
 ---
 
