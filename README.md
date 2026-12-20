@@ -1,9 +1,9 @@
 # Hi, I'm Akmal Yerzakov 👋
 
-Second-year Computer Science student at **INHA University in Tashkent (IUT)**, working toward **data engineering and MLOps**.
-Right now I'm focused on networking and DevOps: computer networks, Linux administration, CI/CD and infrastructure as code.
+Second-year Computer Science student at **INHA University in Tashkent (IUT)**, working toward **IT security, especially cloud security**.
+Right now I'm building the foundations: computer networks (CCNA), Linux administration, and a hands-on network lab I'm documenting here.
 
-🔗 **Portfolio:** [yerzakovakmal.github.io](https://yerzakovakmal.github.io), with projects, a roadmap and an AI assistant you can ask about me.
+🔗 **Portfolio:** [yerzakovakmal.github.io](https://yerzakovakmal.github.io)
 
 ---
 
@@ -37,22 +37,18 @@ Right now I'm focused on networking and DevOps: computer networks, Linux adminis
 
 ## 🗺️ Roadmap
 
-A five-phase plan toward MLOps. It's a direction I'm following, not a finished checklist:
+A five-phase path toward cloud security. It's a direction I'm following, not a finished checklist:
 
-1. ✅ **Foundations:** Python, SQL, data structures, statistics
-2. 🟡 **Data engineering core:** pipelines, Airflow, dbt, databases, ClickHouse
-3. 🔵 **Networking & DevOps core:** computer networks, Linux (LFCS), GitLab CI/CD, Terraform, containers, cloud *(current focus)*
-4. ⚪ **ML engineering:** model deployment, monitoring, MLOps tooling
-5. ⚪ **Production MLOps:** owning full pipelines, scaling, systems integration
-
-## 📚 How I learn
-
-I keep a structured Obsidian knowledge base with notes from university courses and from DevOps, data engineering and ML coursework (KodeKloud, dbt Fundamentals, ClickHouse, Google ML and Data Analytics, Yandex ML School). Most of my project work starts in those notes.
+1. ✅ **Foundations:** Python, SQL, data structures, data engineering basics
+2. 🔵 **Networking & Linux:** CCNA, Linux administration (LFCS), a hands-on network lab *(current focus)*
+3. ⚪ **Cloud & DevOps:** AWS (Solutions Architect Associate), Terraform, GitLab CI/CD, containers
+4. ⚪ **Security core:** CompTIA Security+, SIEM and log analysis, MITRE ATT&CK
+5. ⚪ **Cloud security:** secure AWS baselines, DevSecOps pipelines, AWS Security Specialty
 
 ## 📫 Contact
 
 - ✉️ [yerzakovakmal@gmail.com](mailto:yerzakovakmal@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/yerzakovakmal)
-- 🌐 [Portfolio](https://yerzakovakmal.lovable.app/)
+- 🌐 [Portfolio](https://yerzakovakmal.github.io)
 
-Open to **data analyst / data engineering internships**.
+Open to **SOC Analyst, Security, and DevOps Internships**.
