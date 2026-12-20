@@ -1,63 +1,58 @@
-# Yerzakov Akmal — Portfolio
+# Hi, I'm Akmal Yerzakov 👋
 
-🔗 **Live site:** [yerzakovakmal.lovable.app](https://yerzakovakmal.lovable.app/)
+Second-year Computer Science student at **INHA University in Tashkent (IUT)**, working toward **data engineering and MLOps**.
+Right now I'm focused on networking and DevOps: computer networks, Linux administration, CI/CD and infrastructure as code.
 
-A personal portfolio site showcasing my background, skills, and projects across software engineering, data, and systems, plus an AI assistant visitors can ask questions to.
+🔗 **Portfolio:** [yerzakovakmal.lovable.app](https://yerzakovakmal.lovable.app/), with projects, a roadmap and an AI assistant you can ask about me.
 
-## About
+---
 
-I'm a second-year Computer Science student at INHA University in Tashkent (IUT), building toward a career in data engineering and MLOps. This site tracks that journey honestly — including the projects still in progress and the parts of the roadmap I haven't reached yet — rather than presenting a polished-but-inflated picture.
+## 🔭 Current focus
 
-## Features
+- **Computer Networks:** CCNA track (IP addressing, routing, switching, troubleshooting)
+- **Linux:** system administration on the LFCS track
+- **GitLab CI/CD:** pipelines, runners and deployment
+- **Terraform:** infrastructure as code (state, modules, AWS)
+- **University:** Data Structures & Algorithms, Java, Linear Algebra, Discrete Mathematics
 
-- **About** — education, location, and background
-- **Skills** — languages, data engineering tools, data analysis/BI, and systems tools
-- **Projects** — flagship builds (CryptoFlow, Weather App) plus supporting work, each linked to its own repo
-- **Roadmap** — a five-phase MLOps learning trajectory with current focus highlighted
-- **Ask Me Anything** — an AI chatbot that answers visitor questions about my background, using only verified profile info
-- **Contact** — direct links to email, LinkedIn, and GitHub
+## 🧰 Skills
 
-## Tech Stack
+| Area | What I've used or studied |
+|---|---|
+| **Languages** | Python, SQL, C++, Java, JavaScript (basics) |
+| **Data engineering** | PostgreSQL, Apache Airflow, dbt, ClickHouse |
+| **Data analysis & BI** | Pandas, NumPy, Seaborn, Matplotlib, Jupyter, Tableau, SQL (CTEs, window functions, normalization) |
+| **Backend** | FastAPI, Pydantic, httpx, REST APIs |
+| **Networking & DevOps** | Git, Docker & Docker Compose, Linux shell · *currently learning:* Computer Networks (CCNA), Linux (LFCS), GitLab CI/CD, Terraform |
 
-- **Frontend:** React, TanStack Start, Tailwind CSS
-- **Chatbot backend:** Supabase Edge Functions + LLM API
-- **Hosting:** Lovable
-- Built and iterated on with [Lovable](https://lovable.dev)
+## 🚀 Projects
 
-## Featured Projects
-
-| Project | Description | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| [CryptoFlow](https://github.com/yerzakovakmal/cryptoflow) *(in progress)* | Multi-container data engineering pipeline for crypto market data | Python, PostgreSQL, Airflow, dbt, Docker Compose |
-| [Weather App](https://github.com/yerzakovakmal/weather_app) | FastAPI-based weather application | Python, FastAPI |
-| [UniTech](https://github.com/yerzakovakmal/student_management_system) | Student course & grade management system (IUT OOP project) | C++, OOP, Binary File I/O |
-| [COVID-19 SQL Analysis](https://github.com/yerzakovakmal/covid19_analysis) | Exploratory SQL analysis of COVID-19 data | SQL |
-| [Asteroids Game](https://github.com/yerzakovakmal/asteroidsgame) | Classic Asteroids arcade recreation | Python |
-| [Finance Tracker](https://github.com/yerzakovakmal/finance_tracker) *(planned)* | Personal finance tracking app | Python |
+| [**Superstore Analysis**](https://github.com/yerzakovakmal/superstore_analysis) | Turns a ~10k-row retail CSV into a 3NF PostgreSQL schema, then analyses sales, customers and products with SQL and Jupyter | Python, Pandas, PostgreSQL, SQLAlchemy, Jupyter |
+| [**COVID-19 Analysis**](https://github.com/yerzakovakmal/covid19_analysis) | Cleaning and analysis of Our World in Data COVID records: case growth, death rates and vaccination progress | SQL (SQLite), Python, Tableau |
+| [**Weather App**](https://github.com/yerzakovakmal/weather_app) | Full-stack app with current weather and a 5-day forecast for any city | FastAPI, Pydantic, httpx, HTML/CSS/JS |
+| [**UniTech**](https://github.com/yerzakovakmal/student_management_system) | Team OOP project: student, professor and admin portal with courses, grades, timetables and tuition | C++, OOP, binary file I/O |
+| [**Asteroids**](https://github.com/yerzakovakmal/asteroidsgame) | Arcade-style space shooter, built while learning game loops and OOP | Python, Pygame |
 
-## Roadmap
+## 🗺️ Roadmap
 
-A living, five-phase MLOps learning plan — not a finished checklist:
+A five-phase plan toward MLOps. It's a direction I'm following, not a finished checklist:
 
-1. **Foundations** — Python, SQL, data structures, statistics
-2. **Data Engineering Core** — pipelines, orchestration (Airflow), transformation (dbt), databases
-3. **DevOps Core** — Docker/Kubernetes, CI/CD, cloud platforms *(current focus)*
-4. **ML Engineering** — model deployment, monitoring, MLOps tooling
-5. **Production MLOps** — full pipeline ownership, scaling, systems integration
+1. ✅ **Foundations:** Python, SQL, data structures, statistics
+2. 🟡 **Data engineering core:** pipelines, Airflow, dbt, databases, ClickHouse
+3. 🔵 **Networking & DevOps core:** computer networks, Linux (LFCS), GitLab CI/CD, Terraform, containers, cloud *(current focus)*
+4. ⚪ **ML engineering:** model deployment, monitoring, MLOps tooling
+5. ⚪ **Production MLOps:** owning full pipelines, scaling, systems integration
 
-## Running Locally
+## 📚 How I learn
 
-```bash
-git clone https://github.com/yerzakovakmal/<repo-name>.git
-cd <repo-name>
-npm install
-npm run dev
-```
+I keep a structured Obsidian knowledge base with notes from university courses and from DevOps, data engineering and ML coursework (KodeKloud, dbt Fundamentals, ClickHouse, Google ML and Data Analytics, Yandex ML School). Most of my project work starts in those notes.
 
-## Contact
+## 📫 Contact
 
-- [yerzakovakmal@gmail.com](mailto:yerzakovakmal@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/yerzakovakmal)
-- [GitHub](https://github.com/yerzakovakmal)
+- ✉️ [yerzakovakmal@gmail.com](mailto:yerzakovakmal@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/yerzakovakmal)
+- 🌐 [Portfolio](https://yerzakovakmal.lovable.app/)
 
-Open to data analyst internship and data engineering opportunities.
+Open to **data analyst / data engineering internships**.
